@@ -1,47 +1,52 @@
 # Hi, I'm Steve
 
-IT operations and infrastructure, 35 years of it. Google DeepMind, Shazam,
-BlackBerry, Apple. I built and ran the IT function at DeepMind from a single
-desk in 2013 to 6,000+ people including 4,000+ AI researchers, and did
-something similar at Shazam before that.
+This is what I build in my own time. It's mostly Python, with some Go as I
+learn it.
 
-I'm looking for my next role. Redundancy in 2026 gave me the time, and I'm
-using it well: sharpening Python, learning Go, and building the things I'd
-been putting off for years. This page is some of that, and proof I can
-still ship.
+It's all here to be used, so help yourself. If something breaks or it's
+missing a feature you need, open an issue.
 
 ## A few things I've built
 
-**tier-zero-grimoire.** Takes a company's support tickets and knowledge base
-and turns them into training data for a Tier 0 LLM support chatbot. Built it
-for real use at DeepMind first.
+**[gedcom-toolkit](https://github.com/stetho/gedcom-toolkit).** A command
+line tool for interrogating family tree files. It finds the impossible dates
+and the probable duplicates, works out how 2 people are related, and tells
+you who to research next.
 
-**content-coding.** An engineering pipeline that runs academic qualitative
-content analysis at scale, on Hansard, Parliament data, and AI incident
-reports. Built partly because I'm doing a Criminology degree at the Open
-University and wanted the technical and academic sides of my life talking
-to each other.
+**[Tempest Weather Platform](https://github.com/stetho/tempest-dashboard).** A personal
+weather station that got out of hand. Started as a page to show the API
+output, ended as 5 services doing forecasting, air quality, camera
+timelapses and dashboards, running at my house in South London. The
+dashboard is the place to start if you have a Tempest of your own.
 
-**ISO 27001 Control Evidence Collector.** A CLI tool that gathers Linux
-system evidence against six Annex A controls and chains it into a
-tamper-evident ledger, so an auditor gets cryptographic proof nothing was
-touched after collection. Runs on ledgerdemain, a hash-chaining library I
-wrote alongside it. Built by a certified ISO 27001 auditor with three
-decades of enterprise IT behind him. Me.
+**[aircraft-watch](https://github.com/stetho/aircraft-watch).** Watches a
+local ADS-B feed and picks out the unusual aircraft from the airliners. I
+wrote it because the Goodyear Blimp flew over my house and I'd like to know
+next time.
 
-**Tempest Weather Platform.** A personal weather station that got out of
-hand. Started as a page to show the API output, ended as five services
-doing forecasting, air quality, camera timelapses and dashboards, running
-on a Raspberry Pi at my house in South London.
+**[tier-zero-grimoire](https://github.com/stetho/tier-zero-grimoire).** Takes
+a company's support tickets and knowledge base and turns them into a
+ready-to-use knowledge base for a Tier 0 LLM support chatbot.
+
+**[ISO 27001 Control Evidence Collector](https://github.com/stetho/iso27001-cec).**
+A CLI tool that gathers Linux system evidence against 6 Annex A controls and
+chains it into a tamper-evident ledger, so an auditor can check nothing was
+touched after collection. Runs on
+[ledgerdemain](https://github.com/stetho/ledgerdemain), a hash-chaining
+library I wrote alongside it. I'm a certified ISO 27001 auditor, so I built
+the thing I'd want to be handed.
+
+**[content-coding](https://github.com/stetho/content-coding).** A pipeline
+that runs academic qualitative content analysis at scale, on Hansard,
+Parliament data, and AI incident reports. Built partly because I'm doing a
+Criminology and Sociology degree at the Open University and wanted the
+technical and academic sides of my life talking to each other.
 
 Full list of everything, live or otherwise, is at [stetho.me](https://stetho.me/projects).
 
 ## Outside the terminal
 
-Improv comedy, mostly. If it paid the bills I'd do it full time. I also
-spent thirteen years watching a decade of frontline AI research happen from
-the inside, which turns out to be useful now that everyone else is asking
-about it.
+Improv comedy, mostly. If it paid the bills I'd do it full time.
 
 ## Get in touch
 
